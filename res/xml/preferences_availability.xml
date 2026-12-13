@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_priv_presence"
+        android:layout="@layout/preference_card_switch_top"
+        android:title="@string/pref_manually_change_presence"
+        android:key="manually_change_presence"
+        android:summary="@string/pref_manually_change_presence_summary"
+        android:defaultValue="@bool/manually_change_presence"
+        android:disableDependentsState="true" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_priv_screen"
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_away_when_screen_off"
+        android:key="away_when_screen_off"
+        android:summary="@string/pref_away_when_screen_off_summary"
+        android:dependency="manually_change_presence"
+        android:defaultValue="@bool/away_when_screen_off" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_priv_dnd"
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_sync_system_dnd"
+        android:key="dnd_on_silent_mode"
+        android:summary="@string/pref_sync_system_dnd_summary"
+        android:dependency="manually_change_presence"
+        android:defaultValue="@bool/dnd_sync_system" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_priv_vibrate"
+        android:layout="@layout/preference_card_switch_bottom"
+        android:title="@string/pref_include_silent_modes"
+        android:key="treat_vibrate_as_silent"
+        android:summary="@string/pref_include_silent_modes_summary"
+        android:dependency="dnd_on_silent_mode"
+        android:defaultValue="@bool/dnd_include_silent_modes" />
+</androidx.preference.PreferenceScreen>

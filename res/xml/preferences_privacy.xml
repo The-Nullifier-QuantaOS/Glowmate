@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/pref_category_engagement_notifications">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_read"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_confirm_messages"
+            android:key="confirm_messages"
+            android:summary="@string/pref_confirm_messages_summary"
+            android:defaultValue="@bool/confirm_messages" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_typing"
+            android:layout="@layout/preference_card_switch_middle"
+            android:title="@string/pref_chat_states"
+            android:key="chat_states"
+            android:summary="@string/pref_chat_states_summary"
+            android:defaultValue="@bool/chat_states" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_lastseen"
+            android:layout="@layout/preference_card_switch_middle"
+            android:title="@string/pref_broadcast_last_activity"
+            android:key="last_activity"
+            android:summary="@string/pref_broadcast_last_activity_summary"
+            android:defaultValue="@bool/last_activity" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_time"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_entity_time"
+            android:key="entity_time"
+            android:summary="@string/pref_entity_time_summary"
+            android:defaultValue="@bool/entity_time" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_interaction">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_correct"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_allow_message_correction"
+            android:key="allow_message_correction"
+            android:summary="@string/pref_allow_message_correction_summary"
+            android:defaultValue="@bool/allow_message_correction" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_not_strangers"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_accept_invites_from_strangers"
+            android:key="accept_invites_from_strangers"
+            android:summary="@string/pref_accept_invites_from_strangers_summary"
+            android:defaultValue="@bool/accept_invites_from_strangers" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/peer_to_peer">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_con_p2p"
+            android:layout="@layout/preference_card_switch_single"
+            android:title="@string/pref_use_relays"
+            android:key="use_relays"
+            android:summary="@string/pref_use_relays_summary"
+            android:defaultValue="@bool/use_relays" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_application">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_google_24dp"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_google_push"
+            android:key="google_push"
+            android:summary="@string/pref_google_push_summary"
+            android:defaultValue="@bool/google_push" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_priv_crash"
+            android:layout="@layout/preference_card_switch_single"
+            android:title="@string/pref_send_crash_reports"
+            android:key="send_crash_reports"
+            android:summary="@string/pref_never_send_crash_summary"
+            android:defaultValue="@bool/send_crash_reports" />
+    </PreferenceCategory>
+</PreferenceScreen>

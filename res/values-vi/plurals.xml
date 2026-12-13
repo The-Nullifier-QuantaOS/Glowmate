@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d giờ</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d tháng</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d thông báo mới</item>
+        <item quantity="one">%d thông báo mới</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d đã bỏ lỡ cuộc gọi</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d đã bỏ lỡ cuộc gọi từ danh bạ %2$d</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d đã bỏ lỡ cuộc gọi từ %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d giây</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Một số tin nhắn không thể được gửi</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">Đã xoá %d chứng nhận</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Xem %1$d thành viên</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d tuần</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%dv tin nhắn</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d cuộc hội thoại chưa đọc</item>
+    </plurals>
+</resources>

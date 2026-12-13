@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/pref_category_server_connection">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_con_settings"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_show_connection_options"
+            android:key="show_connection_options"
+            android:summary="@string/pref_show_connection_options_summary"
+            android:defaultValue="@bool/show_connection_options" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_con_tor"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_use_tor"
+            android:key="use_tor"
+            android:summary="@string/pref_use_tor_summary"
+            android:defaultValue="@bool/use_tor" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/group_chats_and_channels"
+        android:key="groups_and_conferences">
+        <ListPreference
+            android:icon="@drawable/ic_con_discovery"
+            android:entries="@array/channel_discovery_entries"
+            android:layout="@layout/preference_card_single"
+            android:title="@string/pref_channel_discovery"
+            android:key="channel_discovery_method"
+            android:summary="@string/pref_channel_discovery_summary"
+            android:defaultValue="@string/default_channel_discovery"
+            android:entryValues="@array/channel_discover_values" />
+    </PreferenceCategory>
+</PreferenceScreen>

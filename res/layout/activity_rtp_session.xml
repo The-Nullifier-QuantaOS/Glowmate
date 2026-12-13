@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/activity_rtp_session_0"
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/pip_placeholder"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ProgressBar
+            android:id="@id/pip_waiting"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:indeterminateOnly="true"
+            android:indeterminateTint="@android:color/white" />
+        <ImageView
+            android:id="@id/pip_warning"
+            android:visibility="gone"
+            android:layout_width="48.0dip"
+            android:layout_height="48.0dip"
+            android:src="@drawable/ic_warning_24dp"
+            app:tint="@android:color/white" />
+    </LinearLayout>
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@id/app_bar_layout"
+        android:visibility="visible"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@id/toolbar"
+            android:layout_width="fill_parent"
+            android:layout_height="?actionBarSize" />
+        <TextView
+            android:textAppearance="?textAppearanceDisplayLarge"
+            android:id="@id/with"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16.0dip"
+            android:layout_marginRight="16.0dip" />
+        <TextView
+            android:textAppearance="?textAppearanceBodyMedium"
+            android:id="@id/with_jid"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16.0dip"
+            android:layout_marginTop="8.0dip"
+            android:layout_marginRight="16.0dip" />
+        <View
+            android:layout_width="fill_parent"
+            android:layout_height="32.0dip" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/button_row"
+        android:layout_below="@id/app_bar_layout">
+        <com.google.android.material.card.MaterialCardView
+            android:id="@id/support_warning"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="24.0dip"
+            android:layout_marginTop="@dimen/rtp_session_duration_top_margin"
+            android:layout_marginRight="24.0dip"
+            android:layout_centerHorizontal="true"
+            android:layout_marginHorizontal="24.0dip"
+            app:cardBackgroundColor="?colorErrorContainer">
+            <RelativeLayout
+                android:padding="12.0dip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@id/no_support_av_icon"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:src="@drawable/ic_warning_48dp"
+                    android:layout_centerVertical="true"
+                    app:tint="?colorOnErrorContainer" />
+                <TextView
+                    android:textAppearance="?textAppearanceBodyLarge"
+                    android:textColor="?colorOnErrorContainer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/clients_may_not_support_av"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="16.0dip"
+                    android:layout_toEndOf="@id/no_support_av_icon" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            android:textAppearance="?textAppearanceTitleLarge"
+            android:id="@id/duration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/rtp_session_duration_top_margin"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="monospace" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@id/contact_photo"
+            android:layout_width="@dimen/publish_avatar_size"
+            android:layout_height="@dimen/publish_avatar_size"
+            android:layout_centerInParent="true"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Circular" />
+    </RelativeLayout>
+    <LinearLayout
+        android:gravity="center"
+        android:id="@id/remote_video_wrapper"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/app_bar_layout"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true">
+        <eu.siacs.conversations.ui.widget.SurfaceViewRenderer
+            android:id="@id/remote_video"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:soundEffectsEnabled="false" />
+    </LinearLayout>
+    <eu.siacs.conversations.ui.widget.SurfaceViewRenderer
+        android:id="@id/local_video"
+        android:visibility="gone"
+        android:layout_width="@dimen/local_video_preview_width"
+        android:layout_height="@dimen/local_video_preview_height"
+        android:layout_marginTop="24.0dip"
+        android:layout_below="@id/app_bar_layout"
+        android:soundEffectsEnabled="false"
+        android:layout_marginEnd="24.0dip"
+        android:layout_alignParentEnd="true"
+        app:elevation="4.0dip" />
+    <ImageView
+        android:id="@id/verified"
+        android:layout_width="40.0dip"
+        android:layout_height="40.0dip"
+        android:layout_marginTop="@dimen/rtp_session_duration_top_margin"
+        android:src="@drawable/ic_verified_user_24dp"
+        android:layout_below="@id/app_bar_layout"
+        android:alpha="0.7"
+        android:layout_marginStart="16.0dip"
+        android:layout_alignParentStart="true"
+        app:tint="#ff1d4ed8" />
+    <ImageView
+        android:id="@id/pip_local_mic_off_indicator"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8.0dip"
+        android:src="@drawable/ic_mic_off_24dp"
+        android:layout_alignParentBottom="true"
+        android:alpha="0.7"
+        android:layout_alignParentEnd="true"
+        app:tint="@android:color/white" />
+    <RelativeLayout
+        android:id="@id/button_row"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24.0dip"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true">
+        <RelativeLayout
+            android:background="@android:color/transparent"
+            android:layout_width="288.0dip"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true">
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@id/reject_call"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16.0dip"
+                android:src="@drawable/ic_call_end_24dp"
+                android:layout_alignParentStart="true"
+                app:backgroundTint="?colorError"
+                app:elevation="4.0dip"
+                app:fabCustomSize="72.0dip"
+                app:maxImageSize="36.0dip"
+                app:tint="?colorOnError" />
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@id/accept_call"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16.0dip"
+                android:src="@drawable/ic_call_24dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+                app:backgroundTint="?colorPrimary"
+                app:elevation="4.0dip"
+                app:fabCustomSize="72.0dip"
+                app:maxImageSize="36.0dip"
+                app:tint="?colorOnPrimary" />
+        </RelativeLayout>
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@id/in_call_action_left"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/in_call_fab_margin"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/end_call"
+            style="?floatingActionButtonSmallSurfaceStyle" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@id/end_call"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/in_call_fab_margin_center"
+            android:src="@drawable/ic_call_end_24dp"
+            android:layout_centerInParent="true"
+            app:backgroundTint="?colorError"
+            app:elevation="4.0dip"
+            app:fabCustomSize="72.0dip"
+            app:maxImageSize="36.0dip"
+            app:tint="?colorOnError" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@id/in_call_action_right"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/in_call_fab_margin"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/end_call"
+            style="?floatingActionButtonSmallSurfaceStyle" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@id/in_call_action_far_right"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/in_call_fab_margin"
+            android:layout_centerVertical="true"
+            android:layout_toEndOf="@id/in_call_action_right"
+            style="?floatingActionButtonSmallSurfaceStyle" />
+    </RelativeLayout>
+    <TextView
+        android:textAppearance="?textAppearanceLabelMedium"
+        android:id="@id/using_account"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8.0dip"
+        android:text="@string/using_account"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">새 알림 %d개</item>
+        <item quantity="one">새 알림 %d개</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d 인증서 삭제됨</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d 메세지</item>
+    </plurals>
+</resources>

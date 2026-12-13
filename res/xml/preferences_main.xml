@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference
+        android:icon="@drawable/ic_pref_interface"
+        android:layout="@layout/preference_card_single"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.InterfaceSettingsFragment"
+        app:summary="@string/pref_summary_appearance"
+        app:title="@string/pref_title_interface" />
+    <Preference
+        android:icon="@drawable/ic_pref_security"
+        android:layout="@layout/preference_card_top"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.SecuritySettingsFragment"
+        app:summary="@string/pref_summary_security"
+        app:title="@string/pref_title_security" />
+    <Preference
+        android:icon="@drawable/ic_pref_privacy"
+        android:layout="@layout/preference_card_bottom"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.PrivacySettingsFragment"
+        app:summary="@string/pref_privacy_summary"
+        app:title="@string/pref_privacy" />
+    <Preference
+        android:icon="@drawable/ic_priv_presence"
+        android:layout="@layout/preference_card_single"
+        android:title="@string/pref_presence_settings"
+        android:summary="@string/pref_presence_settings_summary"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.AvailabilitySettingsFragment" />
+    <Preference
+        android:icon="@drawable/ic_pref_notifications"
+        android:layout="@layout/preference_card_top"
+        android:title="@string/notifications"
+        android:summary="@string/pref_notifications_summary"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.NotificationsSettingsFragment" />
+    <Preference
+        android:icon="@drawable/ic_pref_attachments"
+        android:layout="@layout/preference_card_bottom"
+        android:title="@string/pref_attachments"
+        android:summary="@string/pref_attachments_summary"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.AttachmentsSettingsFragment" />
+    <Preference
+        android:icon="@drawable/ic_pref_connection"
+        android:layout="@layout/preference_card_top"
+        android:key="connection"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.ConnectionSettingsFragment"
+        app:summary="@string/pref_connection_summary_w_cd"
+        app:title="@string/pref_connection_options" />
+    <Preference
+        android:icon="@drawable/ic_pref_backup"
+        android:layout="@layout/preference_card_middle"
+        android:title="@string/backup_and_restore"
+        android:key="backup"
+        android:summary="@string/pref_backup_summary"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.BackupSettingsFragment" />
+    <Preference
+        android:icon="@drawable/ic_pref_unifiedpush"
+        android:layout="@layout/preference_card_bottom"
+        android:key="up"
+        app:fragment="eu.siacs.conversations.ui.fragment.settings.UpSettingsFragment"
+        app:summary="@string/unified_push_summary"
+        app:title="@string/unified_push_distributor" />
+    <Preference
+        android:icon="@drawable/ic_pref_about_logo"
+        android:layout="@layout/preference_card_single"
+        android:title="App info"
+        android:key="about">
+        <intent
+            android:targetPackage="@string/applicationId"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="eu.siacs.conversations.ui.AboutActivity" />
+    </Preference>
+</PreferenceScreen>

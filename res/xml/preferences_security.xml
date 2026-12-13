@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/pref_category_e2ee">
+        <ListPreference
+            android:icon="@drawable/ic_sec_tls"
+            android:entries="@array/omemo_setting_entries"
+            android:layout="@layout/preference_card_top"
+            android:title="@string/pref_omemo_setting"
+            android:key="omemo"
+            android:summary="@string/pref_omemo_setting_summary_default_on"
+            android:defaultValue="@string/omemo_setting_default"
+            android:entryValues="@array/omemo_setting_entry_values" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_sec_blind"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_blind_trust_before_verification"
+            android:key="btbv"
+            android:summary="@string/pref_blind_trust_before_verification_summary"
+            android:defaultValue="@bool/btbv" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_server_connection"
+        android:key="server_connection">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_sec_ca"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_title_trust_system_ca_store"
+            android:key="trust_system_ca_store"
+            android:summary="@string/pref_title_trust_system_ca_store_summary"
+            android:defaultValue="@bool/trust_system_ca_store" />
+        <Preference
+            android:layout="@layout/preference_card_middle"
+            android:title="@string/pref_remove_trusted_certificates_title"
+            android:key="remove_trusted_certificates"
+            android:summary="@string/pref_remove_trusted_certificates_summary" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_sec_tls"
+            android:layout="@layout/preference_card_switch_middle"
+            android:title="@string/strong_transport_security"
+            android:key="require_tls_v1_3"
+            android:summary="@string/require_tls_v1_3"
+            android:defaultValue="@bool/require_tls_v1_3" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_sec_mitm"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/detect_mim"
+            android:key="channel_binding_required"
+            android:summary="@string/detect_mim_summary"
+            android:defaultValue="@bool/require_channel_binding" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_on_this_device">
+        <ListPreference
+            android:icon="@drawable/ic_sec_delete"
+            android:layout="@layout/preference_card_single"
+            android:title="@string/pref_automatically_delete_messages"
+            android:key="automatic_message_deletion"
+            android:summary="@string/pref_automatically_delete_messages_description"
+            android:defaultValue="@integer/automatic_message_deletion" />
+    </PreferenceCategory>
+</PreferenceScreen>

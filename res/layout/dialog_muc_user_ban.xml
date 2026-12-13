@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:tag="layout/dialog_muc_user_ban_0"
+    android:padding="?dialogPreferredPadding"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?textAppearanceBodyLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/muc_user_ban_explainer" />
+    <TextView
+        android:textAppearance="?textAppearanceBodyMedium"
+        android:id="@id/jid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12.0sp"
+        android:layout_marginBottom="12.0sp"
+        android:maxLines="1"
+        android:fontFamily="monospace"
+        android:layout_marginVertical="12.0sp" />
+    <CheckBox
+        android:id="@id/delete_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@plurals/delete_n_messages" />
+</LinearLayout>

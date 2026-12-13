@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/sd_ic_explore"
+        android:id="@id/discover_public_channels"
+        android:title="@string/sd_discover" />
+    <item
+        android:icon="@drawable/sd_ic_campaign"
+        android:id="@id/create_public_channel"
+        android:title="@string/sd_create_public" />
+    <item
+        android:icon="@drawable/ic_login_24dp"
+        android:id="@id/join_public_channel"
+        android:title="@string/sd_join_public" />
+    <item
+        android:icon="@drawable/ic_group_24dp"
+        android:id="@id/create_private_group_chat"
+        android:title="@string/sd_create_private_group" />
+    <item
+        android:icon="@drawable/sd_ic_person_add"
+        android:id="@id/create_contact"
+        android:title="@string/sd_add_contact" />
+</menu>

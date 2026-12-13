@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/item_filter_type_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/icon"
+        android:layout_width="24.0dip"
+        android:layout_height="24.0dip"
+        android:layout_centerVertical="true"
+        android:importantForAccessibility="no" />
+    <TextView
+        android:textAppearance="?textAppearanceBodyLarge"
+        android:id="@id/name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16.0dip"
+        android:layout_marginRight="16.0dip"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/checkbox"
+        android:layout_toEndOf="@id/icon"
+        android:layout_marginHorizontal="16.0dip" />
+    <CheckBox
+        android:id="@id/checkbox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

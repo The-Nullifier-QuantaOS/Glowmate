@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ListPreference
+        android:icon="@drawable/ic_up_account"
+        android:layout="@layout/preference_card_top"
+        android:title="@string/pref_up_push_account_title"
+        android:key="up_push_account"
+        android:summary="@string/pref_up_push_account_summary"
+        android:defaultValue="@string/default_push_account" />
+    <EditTextPreference
+        android:icon="@drawable/ic_up_server"
+        android:layout="@layout/preference_card_bottom"
+        android:title="@string/pref_up_push_server_title"
+        android:key="up_push_server"
+        android:defaultValue="@string/default_push_server"
+        app:useSimpleSummaryProvider="true" />
+    <Preference
+        android:layout="@layout/preference_card_bottom"
+        android:summary="@string/pref_up_long_summary" />
+</PreferenceScreen>

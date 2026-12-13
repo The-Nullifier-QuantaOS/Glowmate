@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen
+        android:icon="@drawable/ic_not_chat"
+        android:layout="@layout/preference_card_top"
+        android:title="@string/pref_message_notification_settings"
+        android:key="message_notification_settings"
+        android:summary="@string/pref_more_notification_settings_summary">
+        <intent
+            android:action="android.settings.CHANNEL_NOTIFICATION_SETTINGS">
+            <extra
+                android:name="android.provider.extra.APP_PACKAGE"
+                android:value="@string/applicationId" />
+            <extra
+                android:name="android.provider.extra.CHANNEL_ID"
+                android:value="messages" />
+        </intent>
+    </PreferenceScreen>
+    <Preference
+        android:layout="@layout/preference_card_middle"
+        android:title="@string/pref_notification_sound"
+        android:key="notification_ringtone"
+        android:summary="@string/pref_notification_sound_summary"
+        android:defaultValue="@string/notification_ringtone"
+        android:ringtoneType="notification" />
+    <SwitchPreferenceCompat
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_headsup_notifications"
+        android:key="notification_headsup"
+        android:summary="@string/pref_headsup_notifications_summary"
+        android:defaultValue="@bool/headsup_notifications" />
+    <SwitchPreferenceCompat
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_vibrate"
+        android:key="vibrate_on_notification"
+        android:summary="@string/pref_vibrate_summary"
+        android:defaultValue="@bool/vibrate_on_notification" />
+    <SwitchPreferenceCompat
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_led"
+        android:key="led"
+        android:summary="@string/pref_led_summary"
+        android:defaultValue="@bool/led" />
+    <Preference
+        android:icon="@drawable/ic_not_ringtone"
+        android:layout="@layout/preference_card_middle"
+        android:title="@string/pref_ringtone"
+        android:key="call_ringtone"
+        android:summary="@string/pref_call_ringtone_summary"
+        android:ringtoneType="ringtone" />
+    <Preference
+        android:icon="@drawable/ic_not_call"
+        android:layout="@layout/preference_card_middle"
+        android:title="@string/pref_fullscreen_notification"
+        android:key="fullscreen_notification"
+        android:summary="@string/pref_fullscreen_notification_summary" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_not_fullscreen"
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_call_integration"
+        android:key="call_integration"
+        android:summary="@string/pref_call_integration_summary"
+        android:defaultValue="@bool/call_integration" />
+    <ListPreference
+        android:icon="@drawable/ic_not_grace"
+        android:entries="@array/grace_periods"
+        android:layout="@layout/preference_card_middle"
+        android:title="@string/pref_notification_grace_period"
+        android:key="grace_period_length"
+        android:summary="@string/pref_notification_grace_period_summary"
+        android:defaultValue="@integer/grace_period"
+        android:entryValues="@array/grace_periods_values" />
+    <Preference
+        android:icon="@drawable/ic_not_story_block"
+        android:layout="@layout/preference_card_middle"
+        android:title="Blocked stories"
+        android:key="story_blocked"
+        android:summary="Contacts whose stories you hid. Tap to unblock">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="org.quantaos.glowmate"
+            android:targetClass="org.quantaos.glowmate.stories.StoryBlockedActivity" />
+    </Preference>
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_not_strangers"
+        android:layout="@layout/preference_card_switch_bottom"
+        android:title="@string/pref_notifications_from_strangers"
+        android:key="notifications_from_strangers"
+        android:summary="@string/pref_notifications_from_strangers_summary"
+        android:defaultValue="@bool/notifications_from_strangers" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_link_24dp"
+        android:layout="@layout/preference_card_switch_bottom"
+        android:title="@string/pref_keep_foreground_service"
+        android:key="enable_foreground_service"
+        android:summary="@string/pref_keep_foreground_service_summary"
+        android:defaultValue="@bool/enable_foreground_service" />
+</PreferenceScreen>

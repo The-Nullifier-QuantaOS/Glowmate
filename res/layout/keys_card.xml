@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@id/foreign_keys_card"
+    android:tag="layout/keys_card_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/activity_horizontal_margin"
+    android:layout_marginTop="@dimen/activity_vertical_margin"
+    android:layout_marginRight="@dimen/activity_horizontal_margin"
+    android:layout_marginBottom="@dimen/activity_vertical_margin"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="@dimen/card_padding_list"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textAppearance="?textAppearanceTitleLarge"
+            android:id="@id/foreign_keys_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/list_padding" />
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/foreign_keys_details"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:textAppearance="?textAppearanceBodyMedium"
+            android:id="@id/no_keys_to_accept"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/list_padding"
+            android:text="@string/no_keys_just_confirm" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">32.0dip</dimen>
+    <dimen name="avatar_on_details_screen_size">96.0dip</dimen>
+    <dimen name="browser_media_size">128.0dip</dimen>
+    <dimen name="media_size">80.0dip</dimen>
+</resources>

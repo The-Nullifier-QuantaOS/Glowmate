@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d multimeediafaili on salvestatud</item>
+        <item quantity="one">%d multimeediafail on salvestatud</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d päeva</item>
+        <item quantity="one">%d päev</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Kustuta %d faili</item>
+        <item quantity="one">Kustuta fail</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Kas oled kindel, et soovid need failid kustutada?</item>
+        <item quantity="one">Kas oled kindel, et soovid selle faili kustutada?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Kustuta %d sõnumit</item>
+        <item quantity="one">Kustuta %d sõnum</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d tundi</item>
+        <item quantity="one">%d tund</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutit</item>
+        <item quantity="one">%d minut</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d kuud</item>
+        <item quantity="one">%d kuu</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uut märguannet</item>
+        <item quantity="one">%d uus märguanne</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d vastamata kõnet</item>
+        <item quantity="one">%d vastamata kõne</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d vastamata kõnet %2$dlt helistajalt</item>
+        <item quantity="one">%1$d vastamata kõne %2$dlt helistajalt</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d vastamata kõnet kasutajalt %2$s</item>
+        <item quantity="one">%1$d vastamata kõne kasutajalt %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekundit</item>
+        <item quantity="one">%d sekund</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Mõnede sõnumite kohaletoimetamine ei õnnestunud</item>
+        <item quantity="one">Sõnumi kohaletoimetamine ei õnnestunud</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d sertifikaati on kustutatud</item>
+        <item quantity="one">%d sertifikaat on kustutatud</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Näita %1$d osalejat</item>
+        <item quantity="one">Näita %1$d osalejat</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d nädalat</item>
+        <item quantity="one">%d nädal</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d sõnumit</item>
+        <item quantity="one">%d sõnum</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d osalejat</item>
+        <item quantity="one">%1$d osaleja</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d lugemata vestlust</item>
+        <item quantity="one">%d lugemata vestlus</item>
+    </plurals>
+</resources>

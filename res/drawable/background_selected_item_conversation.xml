@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <solid
+                android:color="?colorSurface" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid
+                android:color="?colorSurfaceContainerHighest" />
+            <corners
+                android:topRightRadius="12.0dip"
+                android:bottomRightRadius="12.0dip" />
+        </shape>
+    </item>
+</layer-list>

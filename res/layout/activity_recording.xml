@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/activity_recording_0"
+    android:background="@drawable/bg_recorder_card"
+    android:padding="8.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:id="@id/button_bar"
+        android:paddingLeft="16.0dip"
+        android:paddingTop="8.0dip"
+        android:paddingRight="16.0dip"
+        android:paddingBottom="8.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/timer"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="8.0dip">
+        <Button
+            android:textColor="#ffc9d6f2"
+            android:id="@id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:layout_centerInParent="true"
+            android:layout_alignParentStart="true"
+            android:backgroundTint="@android:color/transparent"
+            app:cornerRadius="20.0dip"
+            app:strokeColor="#ff3a4c82"
+            app:strokeWidth="2.0dip"
+            style="@style/Widget.Material3.Button.OutlinedButton" />
+        <com.google.android.material.button.MaterialButton
+            android:textColor="#ffffffff"
+            android:id="@id/share_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/attach"
+            android:layout_centerInParent="true"
+            android:layout_alignParentEnd="true"
+            android:backgroundTint="#ff1d4ed7"
+            app:cornerRadius="20.0dip"
+            app:icon="@drawable/voice_send"
+            app:iconSize="22.0dip"
+            app:iconTint="@null" />
+    </RelativeLayout>
+    <TextView
+        android:textAppearance="?textAppearanceDisplayLarge"
+        android:textSize="38.0sp"
+        android:textColor="#ffffffff"
+        android:id="@id/timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="8.0dip"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="monospace" />
+</RelativeLayout>

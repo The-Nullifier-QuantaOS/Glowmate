@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">已保存 %d 个媒体文件</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">删除 %d 个文件</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">您确定要删除所选文件吗？</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">删除 %d 条消息</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d 小时</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d 分钟</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d 个月</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 条新通知</item>
+        <item quantity="one">%d 条新通知</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d 个未接来电</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">来自 %2$d 位联系人的 %1$d 个未接来电</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">来自 %2$s 的 %1$d 个未接来电</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">部分消息无法成功发送</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d 个证书已删除</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">查看 %1$d 位参与者</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d 周</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d 条消息</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d 位参与者</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d 个未读对话</item>
+    </plurals>
+</resources>

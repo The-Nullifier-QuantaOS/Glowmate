@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/start_conversation"
+        android:visible="false"
+        android:title="@string/start_chat" />
+    <item
+        android:id="@id/action_contact_details"
+        android:visible="false"
+        android:title="@string/action_contact_details" />
+    <item
+        android:id="@id/invite"
+        android:visible="false"
+        android:title="@string/invite_again" />
+    <item
+        android:id="@id/send_private_message"
+        android:visible="false"
+        android:title="@string/send_private_message" />
+    <item
+        android:id="@id/manage_permissions"
+        android:visible="false"
+        android:title="@string/manage_permission">
+        <menu>
+            <item
+                android:id="@id/give_membership"
+                android:visible="false"
+                android:title="@string/give_membership" />
+            <item
+                android:id="@id/remove_membership"
+                android:visible="false"
+                android:title="@string/remove_membership" />
+            <item
+                android:id="@id/give_admin_privileges"
+                android:visible="false"
+                android:title="@string/make_admin" />
+            <item
+                android:id="@id/remove_admin_privileges"
+                android:visible="false"
+                android:title="@string/dismiss_as_admin" />
+            <item
+                android:id="@id/give_owner_privileges"
+                android:visible="false"
+                android:title="@string/make_owner" />
+            <item
+                android:id="@id/revoke_owner_privileges"
+                android:visible="false"
+                android:title="@string/dismiss_as_owner" />
+        </menu>
+    </item>
+    <item
+        android:id="@id/remove_from_room"
+        android:visible="false"
+        android:title="@string/remove_from_room" />
+</menu>

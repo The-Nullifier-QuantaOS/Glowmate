@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="#fff5c46b" />
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/ic_chip_shield_glyph"
+        android:inset="3.0dip" />
+</layer-list>

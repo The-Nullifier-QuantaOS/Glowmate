@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d media files saved</item>
+        <item quantity="one">%d media file saved</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d days</item>
+        <item quantity="one">%d day</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Delete %d files</item>
+        <item quantity="one">Delete file</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Are you sure you want to delete these files?</item>
+        <item quantity="one">Are you sure you want to delete this file?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Delete %d messages</item>
+        <item quantity="one">Delete %d message</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d hours</item>
+        <item quantity="one">%d hour</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutes</item>
+        <item quantity="one">%d minute</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d months</item>
+        <item quantity="one">%d month</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d missed calls</item>
+        <item quantity="one">%d missed call</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d missed calls from %2$d contacts</item>
+        <item quantity="one">%1$d missed calls from %2$d contact</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d missed calls from %2$s</item>
+        <item quantity="one">%1$d missed call from %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d seconds</item>
+        <item quantity="one">%d second</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Some messages could not be delivered</item>
+        <item quantity="one">A message could not be delivered</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certificates deleted</item>
+        <item quantity="one">%d certificate deleted</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">View %1$d Participants</item>
+        <item quantity="one">View %1$d Participant</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d weeks</item>
+        <item quantity="one">%d week</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d messages</item>
+        <item quantity="one">%d message</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d Participants</item>
+        <item quantity="one">%1$d Participant</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d unread chats</item>
+        <item quantity="one">%d unread chat</item>
+    </plurals>
+</resources>

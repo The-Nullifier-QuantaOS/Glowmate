@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d日</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">ファイル%d件を削除</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">本当に削除しますか？</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d時間</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d分</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%dか月</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d 件の新しい通知</item>
+        <item quantity="one">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">不在着信%d件</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%2$d人から%1$d件の不在着信</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%2$sから%1$d件の不在着信</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d秒</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">一部のメッセージを配信できませんでした</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d個の証明書を削除しました</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">%1$d人の参加者を表示</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d週</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d件のメッセージ</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">参加者%1$d人</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">未読の会話 %d 件</item>
+    </plurals>
+</resources>

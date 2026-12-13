@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d dagen</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d uur</item>
+        <item quantity="one">%d uur</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minuten</item>
+        <item quantity="one">%d minuut</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d maanden</item>
+        <item quantity="one">%d maand</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nieuwe meldingen</item>
+        <item quantity="one">%d nieuwe melding</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d gemiste oproepen</item>
+        <item quantity="one">%d gemiste oproep</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d gemiste oproepen van %2$d contactpersonen</item>
+        <item quantity="one">%1$d gemiste oproep van %2$d contactpersoon</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d gemiste oproepen van %2$s</item>
+        <item quantity="one">%1$d gemiste oproep van %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d seconden</item>
+        <item quantity="one">%d seconde</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Sommige berichten kunnen niet worden afgeleverd</item>
+        <item quantity="one">Een bericht kan niet worden afgeleverd</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certificaten verwijderd</item>
+        <item quantity="one">%d certificaat verwijderd</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Bekijk %1$d deelnemers</item>
+        <item quantity="one">Bekijk %1$d deelnemer</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d weken</item>
+        <item quantity="one">%d week</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d berichten</item>
+        <item quantity="one">%d bericht</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d ongelezen gesprekken</item>
+        <item quantity="one">%d ongelezen gesprek</item>
+    </plurals>
+</resources>

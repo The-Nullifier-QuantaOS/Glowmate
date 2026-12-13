@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d أيام</item>
+        <item quantity="zero">%d يوم</item>
+        <item quantity="one">%d يوم</item>
+        <item quantity="two">%d يومين</item>
+        <item quantity="few">%d أيام</item>
+        <item quantity="many">%d أيام</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d ساعات</item>
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">%d ساعة</item>
+        <item quantity="two">%d ساعتين</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعات</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d دقائق</item>
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">%d دقيقة</item>
+        <item quantity="two">%d دقيقتين</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقائق</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d أشهر</item>
+        <item quantity="zero">%d شهر</item>
+        <item quantity="one">%d شهر</item>
+        <item quantity="two">%d شهرين</item>
+        <item quantity="few">%d أشهر</item>
+        <item quantity="many">%dأشهر</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d إشعار جديد</item>
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d ثواني</item>
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">%d ثانية</item>
+        <item quantity="two">%d ثانيتين</item>
+        <item quantity="few">%d ثواني</item>
+        <item quantity="many">%d ثواني</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d أسابيع</item>
+        <item quantity="zero">%d أسبوع</item>
+        <item quantity="one">%d أسبوع</item>
+        <item quantity="two">%d أسبوعين</item>
+        <item quantity="few">%d أسابيع</item>
+        <item quantity="many">%d أسابيع</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d رسائل</item>
+        <item quantity="zero">%d رسائل</item>
+        <item quantity="one">%d رسالة</item>
+        <item quantity="two">%d رسالتين</item>
+        <item quantity="few">%d رسائل</item>
+        <item quantity="many">%d رسائل</item>
+    </plurals>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/item_media_preview_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/media_preview"
+        android:background="?colorSurfaceContainerHighest"
+        android:layout_width="@dimen/media_preview_size"
+        android:layout_height="@dimen/media_preview_size"
+        android:layout_margin="6.0dip"
+        android:scaleType="centerCrop"
+        android:layout_centerInParent="true" />
+    <ImageButton
+        android:id="@id/delete_button"
+        android:background="?selectableItemBackgroundBorderless"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_cancel_24dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

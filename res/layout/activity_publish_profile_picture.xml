@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/activity_publish_profile_picture_0"
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@id/app_bar_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@id/toolbar"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="?actionBarSize" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/button_bar"
+        android:layout_below="@id/app_bar_layout">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/activity_horizontal_margin"
+            android:layout_marginTop="@dimen/activity_vertical_margin"
+            android:layout_marginRight="@dimen/activity_horizontal_margin"
+            android:layout_marginBottom="@dimen/activity_vertical_margin">
+            <FrameLayout
+                android:id="@id/account_image_wrapper"
+                android:background="@drawable/background_account_profile_picture"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/publish_avatar_top_margin"
+                android:layout_marginBottom="8.0dip"
+                android:foreground="@drawable/foreground_round_cutout_overlay">
+                <ImageView
+                    android:id="@id/account_image"
+                    android:layout_width="@dimen/publish_avatar_size"
+                    android:layout_height="@dimen/publish_avatar_size"
+                    android:contentDescription="@string/your_avatar_tap_to_select_new_avatar" />
+            </FrameLayout>
+            <TextView
+                android:textAppearance="?textAppearanceBodyMedium"
+                android:id="@id/hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/touch_to_choose_picture" />
+            <TextView
+                android:textAppearance="?textAppearanceBodyMedium"
+                android:id="@id/secondary_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/or_long_press_for_default" />
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@id/contact_only"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12.0dip"
+                android:layout_marginBottom="12.0dip"
+                android:text="@string/show_to_contacts_only"
+                android:layout_marginVertical="12.0dip" />
+            <TextView
+                android:textAppearance="?textAppearanceBodyMedium"
+                android:textColor="?colorError"
+                android:id="@id/hint_or_warning"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12.0dip"
+                android:layout_marginBottom="12.0dip"
+                android:layout_marginVertical="12.0dip" />
+        </LinearLayout>
+    </ScrollView>
+    <RelativeLayout
+        android:id="@id/button_bar"
+        android:paddingLeft="16.0dip"
+        android:paddingTop="8.0dip"
+        android:paddingRight="16.0dip"
+        android:paddingBottom="8.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="8.0dip">
+        <Button
+            android:id="@id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:layout_centerInParent="true"
+            android:layout_alignParentStart="true"
+            style="@style/Widget.Material3.Button.TextButton" />
+        <Button
+            android:enabled="false"
+            android:id="@id/publish_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/publish"
+            android:layout_centerInParent="true"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</RelativeLayout>

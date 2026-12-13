@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_att_download"
+        android:layout="@layout/preference_card_switch_single"
+        android:title="@string/pref_save_to_gallery"
+        android:key="use_shared_storage"
+        android:summary="@string/pref_save_to_gallery_summary"
+        android:defaultValue="@bool/use_shared_storage" />
+    <PreferenceCategory
+        android:title="@string/pref_category_receiving"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <ListPreference
+            android:icon="@drawable/ic_att_download"
+            android:layout="@layout/preference_card_single"
+            android:title="@string/pref_automatic_download"
+            android:key="auto_accept_file_size"
+            android:defaultValue="@integer/auto_accept_filesize"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_sending"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <ListPreference
+            android:icon="@drawable/ic_att_photo"
+            android:entries="@array/picture_compression_entries"
+            android:layout="@layout/preference_card_top"
+            android:title="@string/pref_picture_compression"
+            android:key="picture_compression"
+            android:defaultValue="@string/picture_compression"
+            android:entryValues="@array/picture_compression_values"
+            app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            android:icon="@drawable/ic_att_video"
+            android:entries="@array/video_compression_entries"
+            android:layout="@layout/preference_card_bottom"
+            android:title="@string/pref_video_compression"
+            android:key="video_compression"
+            android:defaultValue="@string/video_compression"
+            android:entryValues="@array/video_compression_values"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_mic_24dp"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_auto_send_recording"
+            android:key="auto_send_recording"
+            android:summary="@string/pref_auto_send_recording_summary"
+            android:defaultValue="@bool/auto_send_recording" />
+    </PreferenceCategory>
+</PreferenceScreen>

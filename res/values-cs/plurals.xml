@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d dnů</item>
+        <item quantity="one">%d den</item>
+        <item quantity="few">%d dny</item>
+        <item quantity="many">%d dnů</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Smazat %d souborů</item>
+        <item quantity="one">Smazat soubor</item>
+        <item quantity="few">Smazat %d soubory</item>
+        <item quantity="many">Smazat %d souborů</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Jste si jisti, že chcete smazat tyto soubory?</item>
+        <item quantity="one">Jste si jisti, že chcete smazat tento soubor?</item>
+        <item quantity="few">Jste si jisti, že chcete smazat tyto soubory?</item>
+        <item quantity="many">Jste si jisti, že chcete smazat tyto soubory?</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d hodin</item>
+        <item quantity="one">%d hodina</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodin</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minut</item>
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minut</item>
+        <item quantity="many">%d minut</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d měsíců</item>
+        <item quantity="one">%d měsíc</item>
+        <item quantity="few">%d měsíce</item>
+        <item quantity="many">%d měsíců</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nových oznámení</item>
+        <item quantity="one">%d nové oznámení</item>
+        <item quantity="few">%d nová oznámení</item>
+        <item quantity="many">%d nového oznámení</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d zmeškaných hovorů</item>
+        <item quantity="one">%d zmeškaný hovor</item>
+        <item quantity="few">%d zmeškané hovory</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d zmeškaných hovorů od %2$d kontaktů</item>
+        <item quantity="one">%1$d zmeškaný hovor od %2$d kontaktu</item>
+        <item quantity="few">%1$d zmeškané hovory od %2$d kontaktů</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d zmeškaných hovorů od %2$s</item>
+        <item quantity="one">%1$d zmeškaný hovor od %2$s</item>
+        <item quantity="few">%1$d zmeškané hovory od %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d vteřin</item>
+        <item quantity="one">%d vteřina</item>
+        <item quantity="few">%d vteřiny</item>
+        <item quantity="many">%d vteřin</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Některé zprávy nemohly být doručeny</item>
+        <item quantity="one">Zpráva nemohla být doručena</item>
+        <item quantity="few">Několik zpráv nemohlo být doručeny</item>
+        <item quantity="many">Některé zprávy nemohly být doručeny</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certifikátů smazáno</item>
+        <item quantity="one">%d certifikát smazán</item>
+        <item quantity="few">%d certifikáty smazány</item>
+        <item quantity="many">%d certifikátů smazáno</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Ukázat %1$d účastníků</item>
+        <item quantity="one">Ukázat %1$d účastníka</item>
+        <item quantity="few">Ukázat %1$d účastníky</item>
+        <item quantity="many">Ukázat %1$d účastníků</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d týdnů</item>
+        <item quantity="one">%d týden</item>
+        <item quantity="few">%d týdny</item>
+        <item quantity="many">%d týdnů</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d zpráv</item>
+        <item quantity="one">%d zpráva</item>
+        <item quantity="few">%d zprávy</item>
+        <item quantity="many">%d zpráv</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d účastníků</item>
+        <item quantity="one">%1$d účastník</item>
+        <item quantity="few">%1$d účastníci</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d nepřečtených chatů</item>
+        <item quantity="one">%d nepřečtený chat</item>
+        <item quantity="few">%d nepřečtené chaty</item>
+    </plurals>
+</resources>

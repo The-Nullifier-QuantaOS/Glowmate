@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d התראות חדשות</item>
+        <item quantity="one">%d התראות חדשות</item>
+        <item quantity="two">%d התראות חדשות</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d חתימות נמחקו</item>
+        <item quantity="one">%d חתימה נמחקה</item>
+        <item quantity="two">%d חתימות נמחקו</item>
+        <item quantity="many">%d חתימות נמחקו</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d הודעות</item>
+        <item quantity="one">הודעה %d</item>
+        <item quantity="two">%d הודעות</item>
+        <item quantity="many">%d הודעות</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">"%d צ'אטים שלא נקראו"</item>
+        <item quantity="one">"%d צ'אט שלא נקרא"</item>
+        <item quantity="two">"%d צ'אטים שלא נקראו"</item>
+    </plurals>
+</resources>

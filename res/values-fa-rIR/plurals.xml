@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d روز</item>
+        <item quantity="one">%d روز</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d ساعت</item>
+        <item quantity="one">%d ساعت</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d دقیقه</item>
+        <item quantity="one">%d دقیقه</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d ماه</item>
+        <item quantity="one">%d ماه</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d تماس ازدست‌رفته</item>
+        <item quantity="one">%d تماس ازدست‌رفته</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d تماس ازدست‌رفته از %2$d مخاطب</item>
+        <item quantity="one">%1$d تماس ازدست‌رفته از %2$d مخاطب</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d تماس ازدست‌رفته از %2$s</item>
+        <item quantity="one">%1$d تماس ازدست‌رفته از %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d ثانیه</item>
+        <item quantity="one">%d ثانیه</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">ارسال برخی از پیام‌ها ممکن نبود</item>
+        <item quantity="one">ارسال یک پیام ممکن نبود</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d گواهینامهٔ امنیتی حذف شد</item>
+        <item quantity="one">%d گواهینامهٔ امنیتی حذف شد</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">%1$d عضو را ببینید</item>
+        <item quantity="one">%1$d عضو را ببینید</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d هفته</item>
+        <item quantity="one">%d هفته</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d پیام</item>
+        <item quantity="one">%d پیام</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d گفتگوی خوانده‌نشده</item>
+        <item quantity="one">%d گفتگوی خوانده‌نشده</item>
+    </plurals>
+</resources>

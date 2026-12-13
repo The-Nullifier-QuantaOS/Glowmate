@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d mediafiler sparade</item>
+        <item quantity="one">%d mediafil sparad</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d dagar</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Ta bort %d filer</item>
+        <item quantity="one">Ta bort fil</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Är du säker på att du vill ta bort de här filerna?</item>
+        <item quantity="one">Är du säker på att du vill radera den här filen?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Ta bort %d meddelanden</item>
+        <item quantity="one">Ta bort %d meddelande</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d timmar</item>
+        <item quantity="one">%d timme</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minuter</item>
+        <item quantity="one">%d minut</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d månader</item>
+        <item quantity="one">%d månad</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nya aviseringar</item>
+        <item quantity="one">%d ny avisering</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d missade samtal</item>
+        <item quantity="one">%d missat samtal</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d missade samtal från %2$d kontakter</item>
+        <item quantity="one">%1$d missat samtal från %2$d kontakt</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d missade samtal från %2$s</item>
+        <item quantity="one">%1$d missat samtal från %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekunder</item>
+        <item quantity="one">%d sekund</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Flera meddelanden kunde inte levereras</item>
+        <item quantity="one">Ett meddelande kunde inte levereras</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certifikat borttagna</item>
+        <item quantity="one">%d certifikat borttaget</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Visa %1$d deltagare</item>
+        <item quantity="one">Visa %1$d deltagare</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d veckor</item>
+        <item quantity="one">%d vecka</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d meddelanden</item>
+        <item quantity="one">%d meddelande</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d deltagare</item>
+        <item quantity="one">%1$d deltagare</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d olästa chattar</item>
+        <item quantity="one">%d oläst chatt</item>
+    </plurals>
+</resources>

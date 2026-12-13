@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d medya dosyası kaydedildi</item>
+        <item quantity="one">%d medya dosyası kaydedildi</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d gün</item>
+        <item quantity="one">%d gün</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">%d dosyayı sil</item>
+        <item quantity="one">Dosyayı sil</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Bu dosyaları silmek istediğinizden emin misiniz?</item>
+        <item quantity="one">Bu dosyayı silmek istediğinizden emin misiniz?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">%d iletiyi sil</item>
+        <item quantity="one">%d iletiyi sil</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d saat</item>
+        <item quantity="one">%d saat</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d dakika</item>
+        <item quantity="one">%d dakika</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d ay</item>
+        <item quantity="one">%d ay</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d cevapsız çağrı</item>
+        <item quantity="one">%d cevapsız çağrı</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%2$d kişi tarafından %1$d cevapsız çağrı</item>
+        <item quantity="one">%2$d tarafından %1$d cevapsız çağrı</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%2$s tarafından %1$d cevapsız çağrı</item>
+        <item quantity="one">%2$s tarafından %1$d cevapsız çağrı</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d saniye</item>
+        <item quantity="one">%d saniye</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Bağzı iletiler gönderilemedi</item>
+        <item quantity="one">aaa</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d sertifika silindi</item>
+        <item quantity="one">%d sertifika silindi</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">%1$d Katılımcılarını görüntüle</item>
+        <item quantity="one">%1$d</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d hafta</item>
+        <item quantity="one">%d hafta</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d ileti</item>
+        <item quantity="one">%d ileti</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d Katılımcılar</item>
+        <item quantity="one">%1$d Katılımcı</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d okunmamış sohbet</item>
+        <item quantity="one">%d okunmamış sohbet</item>
+    </plurals>
+</resources>

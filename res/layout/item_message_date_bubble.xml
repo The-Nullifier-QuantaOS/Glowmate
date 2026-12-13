@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:tag="layout/item_message_date_bubble_0"
+    android:paddingTop="4.0dip"
+    android:paddingBottom="4.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="4.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:id="@id/message_box"
+        android:background="@drawable/background_message_separator"
+        android:paddingLeft="16.0dip"
+        android:paddingTop="8.0dip"
+        android:paddingRight="16.0dip"
+        android:paddingBottom="8.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="?colorSecondaryContainer"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="8.0dip">
+        <TextView
+            android:textAppearance="?textAppearanceBodyMedium"
+            android:textColor="?colorOnSecondaryContainer"
+            android:id="@id/message_body"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

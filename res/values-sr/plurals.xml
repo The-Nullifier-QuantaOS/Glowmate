@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d датотека сачувано</item>
+        <item quantity="one">%d датотека сачувана</item>
+        <item quantity="few">%d датотеке сачуване</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d дана</item>
+        <item quantity="one">%d дан</item>
+        <item quantity="few">%d дана</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Обриши %d датотека</item>
+        <item quantity="one">Обриши %d датотеку</item>
+        <item quantity="few">Обриши %d датотеке</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Да ли си сигуран/на да желиш да обришеш датотека?</item>
+        <item quantity="one">Да ли си сигуран/на да желиш да обришеш датотеку?</item>
+        <item quantity="few">Да ли си сигуран/на да желиш да обришеш датотеке?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Обриши %d порука</item>
+        <item quantity="one">Обриши %d поруку</item>
+        <item quantity="few">Обриши %d поруке</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d сати</item>
+        <item quantity="one">%d сат</item>
+        <item quantity="few">%d сата</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d минута</item>
+        <item quantity="one">%d минута</item>
+        <item quantity="few">%d минуте</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d месеци</item>
+        <item quantity="one">%d месец</item>
+        <item quantity="few">%d месеца</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нових обавештења</item>
+        <item quantity="one">%d ново обавештење</item>
+        <item quantity="few">%d нова обавештења</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d пропуштених позива</item>
+        <item quantity="one">%d пропуштен позив</item>
+        <item quantity="few">%d пропуштена позива</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d пропуштених позива од %2$d контаката</item>
+        <item quantity="one">%1$d пропуштен позив од %2$d контаката</item>
+        <item quantity="few">%1$d пропуштена позива од %2$d контаката</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d пропуштених позива од %2$s</item>
+        <item quantity="one">%1$d пропуштен позив од %2$s</item>
+        <item quantity="few">%1$d пропуштена позива од %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d секунди</item>
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунде</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Порука није могло да се испоручи</item>
+        <item quantity="one">Порука није могла да се испоручи</item>
+        <item quantity="few">Поруке нису могле да се испоруче</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d сертификата обрисано</item>
+        <item quantity="one">%d сертификат обрисан</item>
+        <item quantity="few">%d сертификата обрисана</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Погледај %1$d учесника</item>
+        <item quantity="one">Погледај %1$d учесника</item>
+        <item quantity="few">Погледај %1$d учесника</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d седмица</item>
+        <item quantity="one">%d седмица</item>
+        <item quantity="few">%d седмице</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d порука</item>
+        <item quantity="one">%d порука</item>
+        <item quantity="few">%d поруке</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d учесника</item>
+        <item quantity="one">%1$d учесник</item>
+        <item quantity="few">%1$d учесника</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d непрочитаних порука</item>
+        <item quantity="one">%d непрочитана порука</item>
+        <item quantity="few">%d непрочитане поруке</item>
+    </plurals>
+</resources>

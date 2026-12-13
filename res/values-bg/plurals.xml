@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d дни</item>
+        <item quantity="one">%d ден</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d часа</item>
+        <item quantity="one">%d час</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d минути</item>
+        <item quantity="one">%d минута</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d месеца</item>
+        <item quantity="one">%d месец</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d нови известия</item>
+        <item quantity="one">%d ново известие</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d секунди</item>
+        <item quantity="one">%d секунда</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Някои съобщения не могат да бъдат доставени</item>
+        <item quantity="one">Едно съобщение не може да бъде доставено</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d сертификата са изтрити</item>
+        <item quantity="one">%d сертификат е изтрит</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Преглед на %1$d членове</item>
+        <item quantity="one">Преглед на %1$d член</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d седмици</item>
+        <item quantity="one">%d седмица</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d съобщения</item>
+        <item quantity="one">%d съобщение</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d непрочетени разговора</item>
+        <item quantity="one">%d непрочетен разговор</item>
+    </plurals>
+</resources>

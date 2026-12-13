@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d wussan</item>
+        <item quantity="one">%d wass</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d yisragen</item>
+        <item quantity="one">%d usrag</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d n tesdatin</item>
+        <item quantity="one">%d n tasdat</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d n wayyuren</item>
+        <item quantity="one">%d n wayyur</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d n tasinin</item>
+        <item quantity="one">%d n tasint</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d n iselkinen ttwakksen</item>
+        <item quantity="one">%d n uselkin yettwakkes</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d n dduṛtat</item>
+        <item quantity="one">%d n dduṛt</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d idiwenniyen ur nettwaɣri ara</item>
+        <item quantity="one">%d udiwenni ur nettwaɣri ara</item>
+    </plurals>
+</resources>

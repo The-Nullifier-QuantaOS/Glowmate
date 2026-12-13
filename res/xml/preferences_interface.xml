@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        android:title="@string/appearance"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_dynamic"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_dynamic_colors"
+            android:key="dynamic_colors"
+            android:summary="@string/pref_dynamic_colors_summary"
+            android:defaultValue="@bool/dynamic_colors" />
+        <ListPreference
+            android:icon="@drawable/ic_iface_theme"
+            android:entries="@array/themes"
+            android:layout="@layout/preference_card_middle"
+            android:title="@string/pref_light_dark_mode"
+            android:key="theme"
+            android:defaultValue="@string/theme"
+            android:entryValues="@array/themes_values"
+            app:useSimpleSummaryProvider="true" />
+        <Preference
+            android:icon="@drawable/ic_iface_bubbles"
+            android:layout="@layout/preference_card_middle"
+            app:fragment="eu.siacs.conversations.ui.fragment.settings.InterfaceBubblesSettingsFragment"
+            app:summary="@string/pref_chat_bubbles_summary"
+            app:title="@string/pref_chat_bubbles" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_tags"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_show_dynamic_tags"
+            android:key="show_dynamic_tags"
+            android:summary="@string/pref_show_dynamic_tags_summary"
+            android:defaultValue="@bool/show_dynamic_tags" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_operating_system"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_screenshot"
+            android:layout="@layout/preference_card_switch_single"
+            android:title="@string/pref_allow_screenshots"
+            android:key="allow_screenshots"
+            android:summary="@string/pref_allow_screenshots_summary"
+            android:defaultValue="@bool/allow_screenshots" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_input_options"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <ListPreference
+            android:icon="@drawable/ic_iface_quick"
+            android:layout="@layout/preference_card_top"
+            android:title="@string/pref_quick_action"
+            android:key="quick_action_button"
+            android:defaultValue="@string/quick_action"
+            android:dialogTitle="@string/choose_quick_action" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_scroll"
+            android:layout="@layout/preference_card_switch_middle"
+            android:title="@string/pref_scroll_to_bottom"
+            android:key="scroll_to_bottom"
+            android:summary="@string/pref_scroll_to_bottom_summary"
+            android:defaultValue="@bool/scroll_to_bottom" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_search"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_start_search"
+            android:key="start_searching"
+            android:summary="@string/pref_start_search_summary"
+            android:defaultValue="@bool/start_searching" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_keyboard_options"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_enter"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_display_enter_key"
+            android:key="display_enter_key"
+            android:summary="@string/pref_display_enter_key_summary"
+            android:defaultValue="@bool/display_enter_key" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_iface_send"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_enter_is_send"
+            android:key="enter_is_send"
+            android:summary="@string/pref_enter_is_send_summary"
+            android:defaultValue="@bool/enter_is_send" />
+    </PreferenceCategory>
+</PreferenceScreen>

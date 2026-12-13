@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d ημέρες</item>
+        <item quantity="one">%d ημέρα</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d ώρες</item>
+        <item quantity="one">%d ώρα</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d λεπτά</item>
+        <item quantity="one">%d λεπτό</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d μήνες</item>
+        <item quantity="one">%d μήνας</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d νέες ειδοποιήσεις</item>
+        <item quantity="one">%d νέα ειδοποίηση</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d αναπάντητες κλήσεις</item>
+        <item quantity="one">%d αναπάντητη κλήση</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d αναπάντητες κλήσεις από %2$d επαφές</item>
+        <item quantity="one">%1$d αναπάντητες κλήσεις από %2$d επαφή</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d αναπάντητες κλήσεις από %2$s</item>
+        <item quantity="one">%1$d αναπάντητη κλήση από %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d δευτερόλεπτα</item>
+        <item quantity="one">%d δευτερόλεπτο</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Κάποια μηνύματα δεν ήταν δυνατό να παραδοθούν</item>
+        <item quantity="one">Κάποιο μήνυμα δεν ήταν δυνατό να παραδοθεί</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d πιστοποιητικά διαγράφηκαν</item>
+        <item quantity="one">%d πιστοποιητικό διαγράφηκε</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Εμφάνιση %1$d συμμετεχόντων</item>
+        <item quantity="one">Εμφάνιση %1$d συμμετέχοντα</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d εβδομάδες</item>
+        <item quantity="one">%d εβδομάδα</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d μηνύματα</item>
+        <item quantity="one">%d μήνυμα</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d Συμμετέχοντες</item>
+        <item quantity="one">%1$d Συμμετέχων</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d μη αναγνωσμένες συζητήσεις</item>
+        <item quantity="one">%d μη αναγνωσμένη συζήτηση</item>
+    </plurals>
+</resources>

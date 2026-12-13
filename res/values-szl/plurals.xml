@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d dni</item>
+        <item quantity="one">%d dziyń</item>
+        <item quantity="few">%d dni</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d godzin</item>
+        <item quantity="one">%d godzina</item>
+        <item quantity="few">%d godziny</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minut</item>
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuty</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d miesiyncy</item>
+        <item quantity="one">%d miesiōnc</item>
+        <item quantity="few">%d miesiōnce</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekund</item>
+        <item quantity="one">%d sekunda</item>
+        <item quantity="few">%d sekundy</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Wielaś wiadōmości niy mogło być dolifrowanych</item>
+        <item quantity="one">Wiadōmość niy mogła być dolifrowano</item>
+        <item quantity="few">Wielaś wiadōmości niy mogło być dolifrowanych</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">Wymazane %d certyfikatōw</item>
+        <item quantity="one">Wymazany %d certyfikat</item>
+        <item quantity="few">Wymazane %d certyfikaty</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Pokoż %1$d uczestnikōw</item>
+        <item quantity="one">Pokoż %1$d uczestnika</item>
+        <item quantity="few">Pokoż %1$d uczestnikōw</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d tydni</item>
+        <item quantity="one">%d tydziyń</item>
+        <item quantity="few">%d tydnie</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d wiadōmości</item>
+        <item quantity="one">%d wiadōmość</item>
+        <item quantity="few">%d wiadōmości</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d niyprzeczytanych kōnwersacyji</item>
+        <item quantity="one">%d niyprzeczytano kōnwersacyjo</item>
+        <item quantity="few">%d niyprzeczytane kōnwersacyje</item>
+    </plurals>
+</resources>

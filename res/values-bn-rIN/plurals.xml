@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%dটি চ্যাট পড়া হয়নি</item>
+        <item quantity="one">%dটি চ্যাট পড়া হয়নি</item>
+    </plurals>
+</resources>

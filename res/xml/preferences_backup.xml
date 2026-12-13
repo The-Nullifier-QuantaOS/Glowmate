@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="@string/backup">
+        <ListPreference
+            android:icon="@drawable/ic_bk_calendar"
+            android:layout="@layout/preference_card_top"
+            android:title="@string/pref_backup_recurring"
+            android:key="recurring_backup"
+            android:defaultValue="@integer/automatic_message_deletion" />
+        <Preference
+            android:icon="@drawable/ic_pref_backup"
+            android:layout="@layout/preference_card_bottom"
+            android:title="@string/pref_create_backup"
+            android:key="create_one_off_backup"
+            android:summary="@string/pref_create_backup_one_off_summary" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/restore">
+        <Preference
+            android:icon="@drawable/ic_bk_restore"
+            android:layout="@layout/preference_card_single"
+            android:title="@string/restore_backup"
+            android:key="restore"
+            android:summary="@string/pref_import_backup_summary">
+            <intent
+                android:targetPackage="@string/applicationId"
+                android:action="android.intent.action.VIEW"
+                android:targetClass="eu.siacs.conversations.ui.ImportBackupActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="@string/pref_category_backup_storage">
+        <Preference
+            android:icon="@drawable/ic_bk_folder"
+            android:layout="@layout/preference_card_single"
+            android:title="@string/pref_backup_location"
+            android:key="backup_location"
+            android:summary="@string/pref_create_backup_summary" />
+    </PreferenceCategory>
+</PreferenceScreen>

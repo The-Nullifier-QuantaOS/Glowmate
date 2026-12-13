@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d aŭdvidaĵoj konservitaj</item>
+        <item quantity="one">%d aŭdvidaĵo konservita</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d tagoj</item>
+        <item quantity="one">%d tago</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Forigi %d dosierojn</item>
+        <item quantity="one">Forigi dosieron</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Ĉu vi certas, ke vi volas forigi ĉi tiujn dosierojn?</item>
+        <item quantity="one">Ĉu vi certas, ke vi volas forigi ĉi tiun dosieron?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Forigi %d mesaĝojn</item>
+        <item quantity="one">Forigi %d mesaĝon</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d horoj</item>
+        <item quantity="one">%d horo</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutoj</item>
+        <item quantity="one">%d minuto</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d monatoj</item>
+        <item quantity="one">%d monato</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d preterpasitaj vokoj</item>
+        <item quantity="one">%d preterpasita voko</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d preterpasitaj vokoj de %2$d kontaktuloj</item>
+        <item quantity="one">%1$d preterpasitaj vokoj de %2$d kontaktulo</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d preterpasitaj vokoj el %2$s</item>
+        <item quantity="one">%1$d preterpasita voko el %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekundoj</item>
+        <item quantity="one">%d sekundo</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Iuj mesaĝoj ne povas esti liveritaj</item>
+        <item quantity="one">Mesaĝo ne povas esti liverita</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d atestiloj forigitaj</item>
+        <item quantity="one">%d atestilo forigita</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Vidi %1$d partoprenantojn</item>
+        <item quantity="one">Vidi %1$d partoprenanton</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d semajnoj</item>
+        <item quantity="one">%d semajno</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d mesaĝoj</item>
+        <item quantity="one">%d mesaĝo</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d partoprenantoj</item>
+        <item quantity="one">%1$d partoprenanto</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d nelegitaj babilejoj</item>
+        <item quantity="one">%d nelegita babilejo</item>
+    </plurals>
+</resources>

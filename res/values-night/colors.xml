@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pref_card">#ff16245a</color>
+    <color name="glow_search_bar">#ff2e3b47</color>
+    <color name="sd_label_background_color">@color/cardview_dark_background</color>
+    <color name="sd_label_text_color">#ffbdbdbd</color>
+    <color name="sd_overlay_color">#aa000000</color>
+</resources>

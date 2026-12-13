@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="vertical"
+    android:tag="layout/item_message_status_0"
+    android:paddingLeft="8.0dip"
+    android:paddingTop="5.0dip"
+    android:paddingRight="8.0dip"
+    android:paddingBottom="5.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/load_more_messages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/load_more_messages"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        style="@style/Widget.Material3.Button.TextButton" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/icon_wrapper"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="32.0dip"
+        android:layout_alignParentTop="true"
+        android:layout_marginEnd="-1.5dip"
+        android:layout_alignParentStart="true">
+        <ImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/status_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:importantForAccessibility="no"
+            android:layout_marginEnd="-1.5dip" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@id/message_photo"
+            android:padding="0.0dip"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:scaleType="fitXY"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.RoundedCornersVeryLight" />
+    </LinearLayout>
+    <TextView
+        android:textAppearance="?textAppearanceBodySmall"
+        android:textStyle="italic"
+        android:gravity="center_vertical"
+        android:id="@id/status_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/contact_has_read_up_to_this_point"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="8.0dip"
+        android:layout_toEndOf="@id/icon_wrapper" />
+</RelativeLayout>

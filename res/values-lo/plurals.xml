@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">ບັນທຶກໄຟລ໌ສື່ແລ້ວ %d ໄຟລ໌</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d ມື້</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">ລົບ %d ໄຟລ໌</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">ເຈົ້າແນ່ໃຈຫຼືບໍ່ວ່າຕ້ອງການລົບໄຟລ໌ເຫຼົ່ານີ້?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">ລຶບ %d ຂໍ້ຄວາມ</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d ຊົ່ວໂມງ</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d ນາທີ</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d ເດືອນ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+        <item quantity="one">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d ສາຍບໍ່ໄດ້ຮັບ</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d ສາຍບໍ່ໄດ້ຮັບຈາກ %2$d ຜູ້ຕິດຕໍ່</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d ສາຍບໍ່ໄດ້ຮັບຈາກ %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d ວິນາທີ</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">ສົ່ງຂໍ້ຄວາມບໍ່ສຳເລັດ</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d ໃບຢັ້ງຢືນຖືກລຶບແລ້ວ</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">ເບິ່ງ %1$d ຜູ້ເຂົ້າຮ່ວມ</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d ອາທິດ</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d ຂໍ້ຄວາມ</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d ຜູ້ເຂົ້າຮ່ວມ</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d ການສົນທະນາທີ່ຍັງບໍ່ໄດ້ອ່ານ</item>
+    </plurals>
+</resources>

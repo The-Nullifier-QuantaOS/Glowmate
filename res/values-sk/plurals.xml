@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nových upozornení</item>
+        <item quantity="one">%d nové upozornenie</item>
+        <item quantity="few">%d nové upozornenia</item>
+        <item quantity="many">%d new notifications</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certifikátov vymazaných</item>
+        <item quantity="one">%d certifikátu vymazaných</item>
+        <item quantity="few">%d certifikátu vymazaných</item>
+        <item quantity="many">%d certifikátov vymazaných</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%dspráv</item>
+        <item quantity="one">%dspráva</item>
+        <item quantity="few">%dsprávy</item>
+        <item quantity="many">%d správ</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%dneprečítaných rozhovorov</item>
+        <item quantity="one">%dneprečítaný rozhovor</item>
+        <item quantity="few">%dneprečítaných rozhovorov</item>
+    </plurals>
+</resources>

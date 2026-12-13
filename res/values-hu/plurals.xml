@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d nap</item>
+        <item quantity="one">%d nap</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d óra</item>
+        <item quantity="one">%d óra</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d perc</item>
+        <item quantity="one">%d perc</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d hónap</item>
+        <item quantity="one">%d hónap</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d új értesítés</item>
+        <item quantity="one">%d új értesítés</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d nem fogadott hívás</item>
+        <item quantity="one">%d nem fogadott hívás</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d nem fogadott hívás %2$d partnertől</item>
+        <item quantity="one">%1$d nem fogadott hívás %2$d partnertől</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d nem fogadott hívás tőle: %2$s</item>
+        <item quantity="one">%1$d nem fogadott hívás tőle: %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d másodperc</item>
+        <item quantity="one">%d másodperc</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Több üzenetet nem sikerült elküldeni</item>
+        <item quantity="one">Az üzenet elküldése sikertelen</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d tanúsítvány törölve</item>
+        <item quantity="one">%d tanúsítvány törölve</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">%1$d résztvevő megtekintése</item>
+        <item quantity="one">%1$d résztvevő megtekintése</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d hét</item>
+        <item quantity="one">%d hét</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d üzenet</item>
+        <item quantity="one">%d üzenet</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d olvasatlan csevegés</item>
+        <item quantity="one">%d olvasatlan csevegés</item>
+    </plurals>
+</resources>

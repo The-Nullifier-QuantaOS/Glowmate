@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="months">
+        <item quantity="other">%d മാസം</item>
+        <item quantity="one">%d മാസം</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d പുതിയ അറിയിപ്പുകൾ</item>
+        <item quantity="one">%d പുതിയ അറിയിപ്പ്</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d സന്ദേശങ്ങൾ</item>
+        <item quantity="one">%d സന്ദേശം</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d വായിക്കാത്ത സംഭാഷണങ്ങൾ</item>
+        <item quantity="one">%d വായിക്കാത്ത സംഭാഷണം</item>
+    </plurals>
+</resources>

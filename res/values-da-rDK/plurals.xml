@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d mediefiler gemt</item>
+        <item quantity="one">%d mediefil gemt</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d dage</item>
+        <item quantity="one">%d dag</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Slet %d filer</item>
+        <item quantity="one">Slet fil</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Er du sikker på, at du vil slette disse filer?</item>
+        <item quantity="one">Er du sikker på, at du vil slette denne fil?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Slet %d beskeder</item>
+        <item quantity="one">Slet %d besked</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d timer</item>
+        <item quantity="one">%d time</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutter</item>
+        <item quantity="one">%d minut</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d måneder</item>
+        <item quantity="one">%d måned</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d mistet opkald</item>
+        <item quantity="one">%d mistet opkald</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d mistet opkald fra %2$d kontakter</item>
+        <item quantity="one">%1$d mistet opkald fra %2$d kontakt</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d mistet opkald fra %2$s</item>
+        <item quantity="one">%1$d mistet opkald fra %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekunder</item>
+        <item quantity="one">%d sekund</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Nogle beskeder kunne ikke leveres</item>
+        <item quantity="one">En besked kunne ikke leveres</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certifikater slettet</item>
+        <item quantity="one">%d certifikat slettet</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Vis %1$d deltagere</item>
+        <item quantity="one">Vis %1$d deltager</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d uger</item>
+        <item quantity="one">%d uge</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d beskeder</item>
+        <item quantity="one">%d besked</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">Deltagere</item>
+        <item quantity="one">Deltager</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d ulæst chats</item>
+        <item quantity="one">%d ulæst chat</item>
+    </plurals>
+</resources>

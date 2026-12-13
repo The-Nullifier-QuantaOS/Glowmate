@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d de fișiere salvate</item>
+        <item quantity="one">%d fișier salvat</item>
+        <item quantity="few">%d fișiere salvate</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d de zile</item>
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Ștergere %d de fișiere</item>
+        <item quantity="one">Ștergere fișier</item>
+        <item quantity="few">Ștergere %d fișiere</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Sigur doriți să ștergeți aceste fișiere?</item>
+        <item quantity="one">Sigur doriți să ștergeți acest fișier?</item>
+        <item quantity="few">Sigur doriți să ștergeți aceste fișiere?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Șterge %d de mesaje</item>
+        <item quantity="one">Șterge %d mesaj</item>
+        <item quantity="few">Șterge %d mesaje</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d de ore</item>
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d de minute</item>
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d de luni</item>
+        <item quantity="one">%d lună</item>
+        <item quantity="few">%d luni</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d de apeluri pierdute</item>
+        <item quantity="one">%d apel pierdut</item>
+        <item quantity="few">%d apeluri pierdute</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d de apeluri pierdute de la %2$d contacte</item>
+        <item quantity="one">%1$d apel pierdut de la %2$d contact</item>
+        <item quantity="few">%1$d apeluri pierdute de la %2$d contact</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d de apeluri pierdute de la %2$s</item>
+        <item quantity="one">%1$d apel pierdut de la %2$s</item>
+        <item quantity="few">%1$d apeluri pierdute de la %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d de secunde</item>
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Niște mesaje nu au putut fi livrate</item>
+        <item quantity="one">Un mesaj nu a putut fi livrat</item>
+        <item quantity="few">Niște mesaje nu au putut fi livrate</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certificate șterse</item>
+        <item quantity="one">%d certificat sters</item>
+        <item quantity="few">%d certificate sterse</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Arată %1$d de participanți</item>
+        <item quantity="one">Arată %1$d participant</item>
+        <item quantity="few">Arată %1$d participanți</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d de săptămâni</item>
+        <item quantity="one">%d săptămână</item>
+        <item quantity="few">%d săptămâni</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d mesaje</item>
+        <item quantity="one">%d mesaj</item>
+        <item quantity="few">%d mesaje</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d de participanți</item>
+        <item quantity="one">%1$d participant</item>
+        <item quantity="few">%1$d participanți</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d de discuții necitite</item>
+        <item quantity="one">%d discuție necitită</item>
+        <item quantity="few">%d discuții necitite</item>
+    </plurals>
+</resources>

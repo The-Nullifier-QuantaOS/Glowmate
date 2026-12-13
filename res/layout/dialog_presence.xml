@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:tag="layout/dialog_presence_0"
+    android:padding="?dialogPreferredPadding"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup
+        android:id="@id/show"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@id/online"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/presence_online" />
+        <RadioButton
+            android:id="@id/away"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/presence_away" />
+        <RadioButton
+            android:id="@id/xa"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/presence_xa" />
+        <RadioButton
+            android:id="@id/dnd"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/presence_dnd" />
+    </RadioGroup>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <eu.siacs.conversations.ui.widget.ImmediateAutoCompleteTextView
+            android:id="@id/status_message"
+            android:padding="16.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/status_message"
+            android:ems="10"
+            android:inputType="textShortMessage" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

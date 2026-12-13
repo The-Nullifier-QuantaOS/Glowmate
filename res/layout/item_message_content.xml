@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textAppearance="?textAppearanceBodyMedium"
+        android:id="@id/message_body"
+        android:tag="layout/item_message_content_0"
+        android:longClickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="4.0dip"
+        android:layout_marginRight="10.0dip"
+        android:breakStrategy="simple"
+        android:layout_marginHorizontal="10.0dip" />
+    <LinearLayout
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:tag="layout/item_message_content_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@id/message_image"
+            android:background="@color/gray_800"
+            android:longClickable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/download_button"
+        android:tag="layout/item_message_content_2"
+        android:visibility="gone"
+        android:longClickable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="4.0dip"
+        android:layout_marginRight="10.0dip"
+        android:layout_marginHorizontal="10.0dip"
+        app:iconSize="24.0dip"
+        style="@style/Widget.Material3.Button.ElevatedButton" />
+    <RelativeLayout
+        android:id="@id/audio_player"
+        android:tag="layout/item_message_content_3"
+        android:background="@drawable/bg_composer_pill"
+        android:paddingLeft="6.0dip"
+        android:paddingRight="14.0dip"
+        android:visibility="gone"
+        android:layout_width="@dimen/audio_player_width"
+        android:layout_height="52.0dip"
+        android:layout_marginLeft="6.0dip"
+        android:layout_marginTop="4.0dip"
+        android:layout_marginRight="6.0dip"
+        android:layout_marginBottom="4.0dip"
+        android:backgroundTint="#ff6bbdf2">
+        <com.google.android.material.button.MaterialButton
+            android:id="@id/play_pause"
+            android:padding="0.0dip"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:minWidth="32.0dip"
+            android:minHeight="32.0dip"
+            android:layout_centerVertical="true"
+            android:insetLeft="0.0dip"
+            android:insetRight="0.0dip"
+            android:insetTop="0.0dip"
+            android:insetBottom="0.0dip"
+            android:backgroundTint="#ff1d4ed7"
+            app:cornerRadius="16.0dip"
+            app:icon="@drawable/ic_play_arrow_24dp"
+            app:iconGravity="textStart"
+            app:iconPadding="0.0dip"
+            app:iconSize="20.0dip"
+            app:iconTint="#ffffffff"
+            style="?materialIconButtonFilledStyle" />
+        <TextView
+            android:textAppearance="?textAppearanceBodySmall"
+            android:textColor="#ff1e3a5f"
+            android:id="@id/runtime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8.0dip"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true" />
+        <SeekBar
+            android:id="@id/progress"
+            android:paddingLeft="0.0dip"
+            android:paddingRight="0.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="26.0dip"
+            android:layout_marginLeft="10.0dip"
+            android:progress="100"
+            android:progressDrawable="@drawable/bg_recording_dialog"
+            android:thumb="@null"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/runtime"
+            android:layout_toEndOf="@id/play_pause"
+            android:splitTrack="false" />
+    </RelativeLayout>
+</merge>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="audio_player_width">288.0dip</dimen>
+    <dimen name="avatar_on_details_screen_size">72.0dip</dimen>
+    <dimen name="image_preview_width">288.0dip</dimen>
+    <dimen name="in_call_fab_margin">12.0dip</dimen>
+    <dimen name="in_call_fab_margin_center">16.0dip</dimen>
+    <dimen name="media_size">64.0dip</dimen>
+    <dimen name="sd_label_max_width">288.0dip</dimen>
+</resources>

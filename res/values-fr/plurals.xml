@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">%d médias enregistrés</item>
+        <item quantity="one">%d média enregistré</item>
+        <item quantity="many">%d médias enregistrés</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d jours</item>
+        <item quantity="one">%d jour</item>
+        <item quantity="many">%d jours</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Suppression de %d fichiers</item>
+        <item quantity="one">Suppression d’un fichier</item>
+        <item quantity="many">Suppression de %d fichiers</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Êtes-vous certain de vouloir supprimer ces fichiers ?</item>
+        <item quantity="one">Êtes-vous certain de vouloir supprimer ce fichier ?</item>
+        <item quantity="many">Êtes-vous certain de vouloir supprimer ces fichiers ?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Supprimer %d messages</item>
+        <item quantity="one">Supprimer %d message</item>
+        <item quantity="many">Supprimer %d de messages</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d heures</item>
+        <item quantity="one">%d heure</item>
+        <item quantity="many">%d heures</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minutes</item>
+        <item quantity="one">%d minute</item>
+        <item quantity="many">%d minutes</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d mois</item>
+        <item quantity="one">%d mois</item>
+        <item quantity="many">%d mois</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d nouvelles notifications</item>
+        <item quantity="one">%d nouvelle notification</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d appels manqués</item>
+        <item quantity="one">%d appel manqué</item>
+        <item quantity="many">%d appels manqués</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d appels manqués de %2$d contacts</item>
+        <item quantity="one">%1$d appels manqués de %2$d contact</item>
+        <item quantity="many">%1$d appels manqués de %2$d contacts</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d appels manqués de %2$s</item>
+        <item quantity="one">%1$d appel manqué de %2$s</item>
+        <item quantity="many">%1$d appels manqués de %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d secondes</item>
+        <item quantity="one">%d seconde</item>
+        <item quantity="many">%d secondes</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">"Certains messages n'ont pas pu être distribués"</item>
+        <item quantity="one">"Un message n'a pas pu être distribué"</item>
+        <item quantity="many">"Certains messages n'ont pas pu être distribués"</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d certificats supprimés</item>
+        <item quantity="one">%d certificat supprimé</item>
+        <item quantity="many">%d certificats supprimés</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Voir %1$d participant·es</item>
+        <item quantity="one">Voir %1$d participant·e</item>
+        <item quantity="many">Voir %1$d participant·es</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d semaines</item>
+        <item quantity="one">%d semaine</item>
+        <item quantity="many">%d semaines</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d messages</item>
+        <item quantity="one">%d message</item>
+        <item quantity="many">%d messages</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d Participant·es</item>
+        <item quantity="one">%1$d Participant·e</item>
+        <item quantity="many">%1$d Participant·es</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d discussions non lues</item>
+        <item quantity="one">%d discussion non lue</item>
+        <item quantity="many">%d discussions non lues</item>
+    </plurals>
+</resources>

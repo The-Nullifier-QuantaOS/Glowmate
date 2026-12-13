@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="attachments_saved">
+        <item quantity="other">U ruajtën %d kartela media</item>
+        <item quantity="one">U ruajt %d kartelë media</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%d ditës</item>
+        <item quantity="one">%d ditë</item>
+    </plurals>
+    <plurals name="delete_files_dialog">
+        <item quantity="other">Fshiji %d kartelat</item>
+        <item quantity="one">Fshije kartelën</item>
+    </plurals>
+    <plurals name="delete_files_dialog_msg">
+        <item quantity="other">Jeni i sigurt se doni të fshihen këto kartela?</item>
+        <item quantity="one">Jeni i sigurt se doni të fshihet kjo kartelë?</item>
+    </plurals>
+    <plurals name="delete_n_messages">
+        <item quantity="other">Fshini %d mesazhe</item>
+        <item quantity="one">Fshini %d mesazh</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d orë</item>
+        <item quantity="one">%d orë</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minuta</item>
+        <item quantity="one">%d minutë</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d muaj</item>
+        <item quantity="one">%d muaj</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d thirrje të humbura</item>
+        <item quantity="one">%d thirrje e humbur</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d thirrje të humbur prej %2$d kontaktesh</item>
+        <item quantity="one">%1$d thirrje të humbur prej %2$d kontakti</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d thirrje të humbura, prej %2$s</item>
+        <item quantity="one">%1$d thirrje e humbur, prej %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekonda</item>
+        <item quantity="one">%d sekondë</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">S’u dhanë dot disa mesazhe</item>
+        <item quantity="one">S’u dha dot një mesazh</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">U fshi %d dëshmi</item>
+        <item quantity="one">U fshi %d dëshmi</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Shihni %1$d Pjesëmarrës</item>
+        <item quantity="one">Shihni %1$d Pjesëmarrës</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d javë</item>
+        <item quantity="one">%d javë</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d mesazhe</item>
+        <item quantity="one">%d mesazh</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d Pjesëmarrës</item>
+        <item quantity="one">%1$d Pjesëmarrës</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d fjalosje të palexuara</item>
+        <item quantity="one">%d fjalosje e palexuar</item>
+    </plurals>
+</resources>

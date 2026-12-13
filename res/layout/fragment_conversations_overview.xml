@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:tag="layout/fragment_conversations_overview_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:elevation="0.0dip"
+        app:liftOnScroll="false">
+        <TextView
+            android:textSize="22.0sp"
+            android:textStyle="bold"
+            android:textColor="#ff356be6"
+            android:gravity="start|center"
+            android:paddingLeft="16.0dip"
+            android:paddingTop="12.0dip"
+            android:paddingBottom="4.0dip"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="Glowmate" />
+        <com.google.android.material.search.SearchBar
+            android:id="@id/search_bar"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/search_in_chats"
+            app:backgroundTint="@color/glow_search_bar"
+            app:layout_scrollFlags="snap" />
+        <org.quantaos.glowmate.stories.StoriesBar
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/list"
+        android:scrollbars="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <RelativeLayout
+        android:layout_gravity="center"
+        android:id="@id/empty_chat_hint"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="48.0dip"
+        android:layout_marginRight="48.0dip"
+        android:layout_marginHorizontal="48.0dip">
+        <ImageView
+            android:id="@id/empty_chat_hint_image"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_forum_thin_48dp"
+            android:layout_centerHorizontal="true"
+            android:importantForAccessibility="no"
+            app:tint="?colorPrimaryFixedDim" />
+        <TextView
+            android:gravity="start|center"
+            android:id="@id/empty_chat_hint_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/empty_conversations_list_hint"
+            android:layout_below="@id/empty_chat_hint_image"
+            style="?textAppearanceBodyMedium" />
+    </RelativeLayout>
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:textColor="#ffffffff"
+        android:layout_gravity="end|bottom|center"
+        android:id="@id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16.0dip"
+        android:text="@string/start_chat"
+        app:backgroundTint="#ff1d4ed7"
+        app:icon="@drawable/ic_chat_24dp"
+        app:iconTint="#ffffffff" />
+    <com.google.android.material.search.SearchView
+        android:id="@id/search_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:hint="@string/search_in_chats"
+        app:layout_anchor="@id/search_bar">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/search_suggestion_list"
+            android:scrollbars="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </com.google.android.material.search.SearchView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

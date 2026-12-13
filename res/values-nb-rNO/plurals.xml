@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d sertifikater slettet</item>
+        <item quantity="one">%d sertifikat slettet</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%dmeldinger</item>
+        <item quantity="one">%d melding</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">uleste meldinger</item>
+        <item quantity="one">ulest melding</item>
+    </plurals>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="other">%d päivää</item>
+        <item quantity="one">%d päivä</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%d tuntia</item>
+        <item quantity="one">%d tunti</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%d minuuttia</item>
+        <item quantity="one">%d minuutti</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="other">%d kuukautta</item>
+        <item quantity="one">%d kuukausi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d uutta ilmoitusta</item>
+        <item quantity="one">%d uusi ilmoitus</item>
+    </plurals>
+    <plurals name="n_missed_calls">
+        <item quantity="other">%d vastaamatonta puhelua</item>
+        <item quantity="one">%d vastaamaton puhelu</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_m_contacts">
+        <item quantity="other">%1$d vastaamatonta puhelua %2$d henkilöltä</item>
+        <item quantity="one">%1$d vastaamatonta puhelua %2$d henkilöltä</item>
+    </plurals>
+    <plurals name="n_missed_calls_from_x">
+        <item quantity="other">%1$d vastaamatonta puhelua henkilöltä %2$s</item>
+        <item quantity="one">%1$d vastaamaton puhelu henkilöltä %2$s</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%d sekuntia</item>
+        <item quantity="one">%d sekunti</item>
+    </plurals>
+    <plurals name="some_messages_could_not_be_delivered">
+        <item quantity="other">Joitain viestejä ei saatu toimitettua</item>
+        <item quantity="one">Viestiä ei saatu toimitettua</item>
+    </plurals>
+    <plurals name="toast_delete_certificates">
+        <item quantity="other">%d varmennetta poistettiin</item>
+        <item quantity="one">%d varmenne poistettiin</item>
+    </plurals>
+    <plurals name="view_users">
+        <item quantity="other">Näytä %1$d osallistujaa</item>
+        <item quantity="one">Näytä %1$d osallistuja</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="other">%d viikkoa</item>
+        <item quantity="one">%d viikko</item>
+    </plurals>
+    <plurals name="x_messages">
+        <item quantity="other">%d viestiä</item>
+        <item quantity="one">%d viesti</item>
+    </plurals>
+    <plurals name="x_participants">
+        <item quantity="other">%1$d osanottajaa</item>
+        <item quantity="one">%1$d osanottaja</item>
+    </plurals>
+    <plurals name="x_unread_conversations">
+        <item quantity="other">%d lukematonta pikakeskustelua</item>
+        <item quantity="one">%d lukematon pikakeskustelu</item>
+    </plurals>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_bub_colorful"
+        android:layout="@layout/preference_card_switch_top"
+        android:title="@string/pref_use_colorful_bubbles"
+        android:key="use_green_background"
+        android:summary="@string/pref_use_colorful_bubbles_summary"
+        android:defaultValue="@bool/use_green_background" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_bub_font"
+        android:layout="@layout/preference_card_switch_middle"
+        android:title="@string/pref_large_font"
+        android:key="large_font"
+        android:summary="@string/pref_large_font_summary"
+        android:defaultValue="@bool/large_font" />
+    <SwitchPreferenceCompat
+        android:icon="@drawable/ic_bub_align"
+        android:layout="@layout/preference_card_switch_bottom"
+        android:title="@string/pref_align_start"
+        android:key="align_start"
+        android:summary="@string/pref_align_start_summary"
+        android:defaultValue="@bool/align_start"
+        android:disableDependentsState="true" />
+    <PreferenceCategory
+        android:title="@string/pref_category_avatars">
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_bub_avatar"
+            android:layout="@layout/preference_card_switch_top"
+            android:title="@string/pref_show_11_chats"
+            android:key="show_avatars"
+            android:summary="@string/pref_show_11_chats_summary"
+            android:defaultValue="@bool/show_avatars" />
+        <SwitchPreferenceCompat
+            android:icon="@drawable/ic_bub_account"
+            android:layout="@layout/preference_card_switch_bottom"
+            android:title="@string/pref_account_avatar"
+            android:key="show_avatars_accounts"
+            android:summary="@string/pref_account_avatar_summary"
+            android:dependency="align_start"
+            android:defaultValue="@bool/show_avatars_accounts" />
+    </PreferenceCategory>
+</PreferenceScreen>

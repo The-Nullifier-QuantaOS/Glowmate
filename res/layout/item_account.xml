@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/item_account_0"
+    android:background="?selectableItemBackground"
+    android:paddingTop="8.0dip"
+    android:paddingBottom="8.0dip"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="8.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/account_image"
+        android:layout_width="48.0dip"
+        android:layout_height="48.0dip"
+        android:contentDescription="@string/account_image_description"
+        android:layout_alignParentStart="true"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.RoundedCornersLight" />
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/avatar_item_distance"
+        android:layout_toStartOf="@id/tgl_account_status"
+        android:layout_toEndOf="@id/account_image">
+        <TextView
+            android:textAppearance="?textAppearanceBodyLarge"
+            android:id="@id/account_jid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:scrollHorizontally="false"
+            android:singleLine="true" />
+        <TextView
+            android:textAppearance="?textAppearanceBodyMedium"
+            android:id="@id/account_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/account_status_unknown" />
+    </LinearLayout>
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@id/tgl_account_status"
+        android:padding="16.0dip"
+        android:focusable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

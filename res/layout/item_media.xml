@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<eu.siacs.conversations.ui.widget.SquareFrameLayout
+    android:tag="layout/item_media_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:id="@id/wrapper"
+        android:background="?selectableItemBackgroundBorderless"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:id="@id/media"
+            android:background="?colorSurfaceContainerHighest"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="2.0dip"
+            android:scaleType="centerInside" />
+        <ImageView
+            android:id="@id/selection_indicator"
+            android:layout_width="32.0dip"
+            android:layout_height="32.0dip"
+            android:layout_margin="8.0dip"
+            android:src="@drawable/ic_check_circle_24dp"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            app:tint="?colorPrimaryContainer" />
+    </RelativeLayout>
+</eu.siacs.conversations.ui.widget.SquareFrameLayout>
