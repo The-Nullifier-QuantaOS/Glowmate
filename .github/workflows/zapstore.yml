@@ -16,8 +16,12 @@ jobs:
       - run: go install github.com/zapstore/zsp/cmd/zsp@latest || go install github.com/zapstore/zsp@v0.4.4
       - name: Check
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: $(go env GOPATH)/bin/zsp publish --check zapstore.yaml
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $(go env GOPATH)/bin/zsp --version || true
+          gh release download --repo ${{ github.repository }} --pattern '*.apk' --dir apk
+          ls -l apk
+          $(go env GOPATH)/bin/zsp apk --extract apk/*.apk
       - name: Publish
         if: ${{ inputs.publish == 'true' }}
         env:
