@@ -1,0 +1,14 @@
+Glowmate is a free, open-source XMPP messenger for Android by QuantaOS. It is a fork of Conversations and keeps its focus on private, decentralised messaging.
+
+Features inherited from Conversations include:
+* Instant messaging over XMPP with any compatible server
+* End-to-end encryption with OMEMO
+* Photo, file and voice message sharing
+* Push notifications through UnifiedPush
+
+Changes in Glowmate:
+* Redesigned icons
+* Updated About screen
+* Optional Bitcoin donation link to support development
+
+Glowmate is licensed under the GPLv3. The source code is on GitHub.

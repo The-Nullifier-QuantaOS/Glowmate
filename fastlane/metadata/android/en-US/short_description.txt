@@ -1,0 +1,1 @@
+QuantaOS fork of Conversations, a free XMPP messenger with OMEMO encryption

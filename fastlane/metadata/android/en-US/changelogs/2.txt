@@ -1,0 +1,1 @@
+Smaller APK: removed the bundled emoji font, so emoji use the system font.
