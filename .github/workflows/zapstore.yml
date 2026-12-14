@@ -14,15 +14,21 @@ jobs:
         with:
           go-version: stable
       - run: go install github.com/zapstore/zsp/cmd/zsp@latest || go install github.com/zapstore/zsp@v0.4.4
-      - name: Check
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Help
         run: |
-          $(go env GOPATH)/bin/zsp --version || true
-          gh release download --repo ${{ github.repository }} --pattern '*.apk' --dir apk
-          ls -l apk
-          $(go env GOPATH)/bin/zsp --help || true
-          $(go env GOPATH)/bin/zsp publish --help || true
+          Z=$(go env GOPATH)/bin/zsp
+          {
+            echo '## zsp version'
+            $Z --version 2>&1 || true
+            echo '## zsp help'
+            echo '```'
+            $Z --help 2>&1 || true
+            echo '```'
+            echo '## zsp publish help'
+            echo '```'
+            $Z publish --help 2>&1 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Publish
         if: ${{ inputs.publish == 'true' }}
         env:
