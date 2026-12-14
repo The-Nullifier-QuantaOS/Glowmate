@@ -1,0 +1,26 @@
+name: Zapstore
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Really publish? (true/false)"
+        default: "false"
+jobs:
+  zapstore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+      - run: go install github.com/zapstore/zsp@latest
+      - name: Check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: $(go env GOPATH)/bin/zsp publish --check zapstore.yaml
+      - name: Publish
+        if: ${{ inputs.publish == 'true' }}
+        env:
+          SIGN_WITH: ${{ secrets.SIGN_WITH }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: $(go env GOPATH)/bin/zsp publish -y zapstore.yaml
