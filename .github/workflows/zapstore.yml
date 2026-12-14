@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
-      - run: go install github.com/zapstore/zsp@latest
+      - run: go install github.com/zapstore/zsp/cmd/zsp@latest || go install github.com/zapstore/zsp@v0.4.4
       - name: Check
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
