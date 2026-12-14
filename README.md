@@ -28,6 +28,8 @@ Part of **QuantaOS** — building free parallel alternatives to the matrix.
 
 ```bash
 git clone https://github.com/The-Nullifier-QuantaOS/Glowmate.git
+```
+
 ## Install
 
 ### Obtainium (recommended until other stores list Glowmate)
