@@ -4,7 +4,7 @@
 
 Glowmate is built for private conversations — end-to-end encrypted messaging, voice and video calls, and a clean, fast UI.
 
-Part of **The Nullifier** — building free parallel alternatives to the matrix.
+Part of **QuantaOS** — building free parallel alternatives to the matrix.
 
 ---
 
